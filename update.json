@@ -7,5 +7,5 @@
   "size": 142900211,
   "sha256": "120f1b420a4ad17224f35890caf32ee3654faabd54aee73044009f826c800114",
   "notes": "Catalog and detail layout updates.\nTelegram download queue and storage browsing.\nManual and automatic update checks.\nAndroid device testing is pending.\n",
-  "apkUrl": "https://github.com/Alchemiisst/Alium/releases/download/v0.1.1/app-release.apk"
+  "apkUrl": "https://github.com/Alchemiisst/Alium/releases/download/v0.1.2/app-release.apk"
 }
